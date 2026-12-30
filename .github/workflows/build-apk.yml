@@ -23,8 +23,6 @@ jobs:
         with:
           gradle-version: '8.13'
 
-      - uses: android-actions/setup-android@v3
-
       - name: Install SDK
         run: sdkmanager "platforms;android-36" "build-tools;35.0.0"
 
