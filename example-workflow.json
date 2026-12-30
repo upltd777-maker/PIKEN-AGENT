@@ -1,0 +1,21 @@
+[
+  {"action":"url","url":"https://claude.ai/new"},
+  {"action":"wait","ms":3000},
+  {"action":"set","package":"EXAMPLE_BROWSER_PACKAGE","id":"EXAMPLE_PROMPT_FIELD_ID","value":"{{topic}}","timeoutMs":30000},
+  {"action":"click","package":"EXAMPLE_BROWSER_PACKAGE","id":"EXAMPLE_SEND_BUTTON_ID"},
+  {"action":"read","package":"EXAMPLE_BROWSER_PACKAGE","id":"EXAMPLE_RESPONSE_ID","variable":"cloudScript","timeoutMs":300000},
+  {"action":"open","package":"EXAMPLE_VIDEO_APP_PACKAGE"},
+  {"action":"set","package":"EXAMPLE_VIDEO_APP_PACKAGE","id":"EXAMPLE_PROMPT_FIELD_ID","value":"{{cloudScript}}"},
+  {"action":"click","package":"EXAMPLE_VIDEO_APP_PACKAGE","id":"EXAMPLE_GENERATE_ID"},
+  {"action":"click","package":"EXAMPLE_VIDEO_APP_PACKAGE","id":"EXAMPLE_DOWNLOAD_ID","timeoutMs":600000},
+  {"action":"url","url":"https://claude.ai/new"},
+  {"action":"wait","ms":3000},
+  {"action":"set","package":"EXAMPLE_BROWSER_PACKAGE","id":"EXAMPLE_PROMPT_FIELD_ID","value":"Write a Bengali caption for this video: {{cloudScript}}"},
+  {"action":"click","package":"EXAMPLE_BROWSER_PACKAGE","id":"EXAMPLE_SEND_BUTTON_ID"},
+  {"action":"read","package":"EXAMPLE_BROWSER_PACKAGE","id":"EXAMPLE_CAPTION_RESPONSE_ID","variable":"cloudCaption","timeoutMs":300000},
+  {"action":"open","package":"EXAMPLE_PUBLISH_APP_PACKAGE"},
+  {"action":"click","package":"EXAMPLE_PUBLISH_APP_PACKAGE","id":"EXAMPLE_UPLOAD_BUTTON_ID"},
+  {"action":"click","package":"EXAMPLE_FILE_PICKER_PACKAGE","text":"{{filename}}"},
+  {"action":"set","package":"EXAMPLE_PUBLISH_APP_PACKAGE","id":"EXAMPLE_CAPTION_FIELD_ID","value":"{{cloudCaption}}"},
+  {"action":"click","package":"EXAMPLE_PUBLISH_APP_PACKAGE","id":"EXAMPLE_PUBLISH_BUTTON_ID"}
+]
